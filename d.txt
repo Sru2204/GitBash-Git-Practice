@@ -1,2 +1,2 @@
-This is first line in d.txt
-This is second line in d.txt
+This is the first line in d.txt
+This is the second line in d.txt
